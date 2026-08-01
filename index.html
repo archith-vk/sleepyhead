@@ -1,0 +1,647 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#f7b7c7" />
+  <title>Happy Girlfriend Day, Sleepyhead ❤️</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;1,600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --rose: #ff7fa2;
+      --rose-dark: #d94f79;
+      --blush: #fff1f5;
+      --cream: #fffaf6;
+      --ink: #3d2530;
+      --muted: #765866;
+      --card: rgba(255,255,255,0.78);
+      --shadow: 0 20px 60px rgba(127, 48, 82, 0.15);
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: "DM Sans", sans-serif;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at 10% 10%, rgba(255, 194, 210, 0.55), transparent 34%),
+        radial-gradient(circle at 90% 25%, rgba(255, 225, 188, 0.5), transparent 30%),
+        linear-gradient(160deg, #fff8fa 0%, #fffaf7 48%, #ffeef4 100%);
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      background-image: radial-gradient(rgba(255,255,255,.75) 1px, transparent 1px);
+      background-size: 24px 24px;
+      opacity: .45;
+      z-index: 0;
+    }
+
+    .petal {
+      position: fixed;
+      top: -12vh;
+      width: 14px;
+      height: 18px;
+      background: linear-gradient(135deg, #ff9ab4, #ffd4df);
+      border-radius: 80% 20% 80% 20%;
+      opacity: .75;
+      z-index: 1;
+      animation: fall linear infinite;
+      filter: drop-shadow(0 4px 6px rgba(180,70,110,.15));
+    }
+
+    @keyframes fall {
+      to { transform: translate3d(var(--drift), 115vh, 0) rotate(720deg); }
+    }
+
+    .page { position: relative; z-index: 2; }
+
+    .nav {
+      position: fixed;
+      top: 16px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: min(92%, 900px);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 12px 18px;
+      border: 1px solid rgba(255,255,255,.75);
+      border-radius: 999px;
+      background: rgba(255,255,255,.66);
+      backdrop-filter: blur(14px);
+      box-shadow: 0 10px 35px rgba(115,47,75,.12);
+      z-index: 50;
+    }
+
+    .brand {
+      font-family: "Playfair Display", serif;
+      font-weight: 600;
+      color: var(--rose-dark);
+      letter-spacing: .2px;
+    }
+
+    .nav a {
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    .hero {
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 110px 22px 70px;
+      text-align: center;
+    }
+
+    .hero-inner { max-width: 950px; }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 13px;
+      border-radius: 999px;
+      background: rgba(255,255,255,.72);
+      border: 1px solid rgba(255,255,255,.85);
+      color: var(--rose-dark);
+      font-weight: 700;
+      font-size: 13px;
+      letter-spacing: .8px;
+      text-transform: uppercase;
+      box-shadow: 0 8px 30px rgba(110,36,70,.08);
+      animation: rise .8s ease both;
+    }
+
+    h1 {
+      margin: 24px auto 18px;
+      font-family: "Playfair Display", serif;
+      font-size: clamp(58px, 10vw, 126px);
+      line-height: .9;
+      letter-spacing: -4px;
+      color: var(--ink);
+      animation: rise 1s .08s ease both;
+    }
+
+    h1 span {
+      display: block;
+      color: var(--rose-dark);
+      font-style: italic;
+      text-shadow: 0 12px 30px rgba(217,79,121,.15);
+    }
+
+    .hero-copy {
+      margin: 0 auto;
+      max-width: 650px;
+      color: var(--muted);
+      font-size: clamp(17px, 2.2vw, 22px);
+      line-height: 1.75;
+      animation: rise 1s .16s ease both;
+    }
+
+    .cta-row {
+      margin-top: 30px;
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      animation: rise 1s .24s ease both;
+    }
+
+    .button {
+      border: none;
+      cursor: pointer;
+      text-decoration: none;
+      padding: 14px 22px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 15px;
+      transition: .25s ease;
+    }
+
+    .button.primary {
+      color: white;
+      background: linear-gradient(135deg, var(--rose), var(--rose-dark));
+      box-shadow: 0 14px 34px rgba(217,79,121,.3);
+    }
+
+    .button.secondary {
+      color: var(--rose-dark);
+      background: rgba(255,255,255,.72);
+      border: 1px solid rgba(255,255,255,.9);
+    }
+
+    .button:hover { transform: translateY(-3px) scale(1.02); }
+
+    @keyframes rise {
+      from { opacity: 0; transform: translateY(25px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .section {
+      width: min(1080px, 92%);
+      margin: 0 auto;
+      padding: 85px 0;
+    }
+
+    .section-header {
+      text-align: center;
+      margin-bottom: 34px;
+    }
+
+    .section-header p {
+      color: var(--rose-dark);
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      font-size: 12px;
+      margin: 0 0 10px;
+    }
+
+    .section-header h2 {
+      margin: 0;
+      font-family: "Playfair Display", serif;
+      font-size: clamp(37px, 6vw, 62px);
+      line-height: 1.08;
+    }
+
+    .glass {
+      background: var(--card);
+      border: 1px solid rgba(255,255,255,.88);
+      backdrop-filter: blur(14px);
+      box-shadow: var(--shadow);
+    }
+
+    .love-letter {
+      position: relative;
+      border-radius: 34px;
+      padding: clamp(28px, 6vw, 62px);
+      overflow: hidden;
+    }
+
+    .love-letter::after {
+      content: "❤";
+      position: absolute;
+      right: -18px;
+      bottom: -70px;
+      font-size: 220px;
+      color: rgba(255,127,162,.09);
+      transform: rotate(-12deg);
+    }
+
+    .love-letter p {
+      position: relative;
+      z-index: 2;
+      font-family: "Playfair Display", serif;
+      font-size: clamp(21px, 3vw, 29px);
+      line-height: 1.75;
+      margin: 0;
+      color: #563644;
+    }
+
+    .love-letter .sign {
+      margin-top: 24px;
+      font-family: "DM Sans", sans-serif;
+      font-weight: 700;
+      color: var(--rose-dark);
+      font-size: 16px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .card {
+      border-radius: 28px;
+      padding: 27px;
+      min-height: 235px;
+      transition: transform .3s ease, box-shadow .3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-8px) rotate(-.3deg);
+      box-shadow: 0 28px 70px rgba(122,43,78,.2);
+    }
+
+    .icon {
+      width: 52px;
+      height: 52px;
+      display: grid;
+      place-items: center;
+      border-radius: 17px;
+      background: linear-gradient(135deg, #ffd6e1, #fff4ee);
+      font-size: 24px;
+      margin-bottom: 18px;
+    }
+
+    .card h3 {
+      margin: 0 0 9px;
+      font-family: "Playfair Display", serif;
+      font-size: 28px;
+    }
+
+    .card p {
+      margin: 0;
+      color: var(--muted);
+      line-height: 1.7;
+    }
+
+    .timeline {
+      display: grid;
+      gap: 16px;
+    }
+
+    .moment {
+      display: grid;
+      grid-template-columns: 76px 1fr;
+      gap: 18px;
+      align-items: center;
+      border-radius: 25px;
+      padding: 18px 22px;
+    }
+
+    .moment .number {
+      width: 58px;
+      height: 58px;
+      border-radius: 20px;
+      display: grid;
+      place-items: center;
+      background: linear-gradient(135deg, var(--rose), var(--rose-dark));
+      color: white;
+      font-family: "Playfair Display", serif;
+      font-size: 22px;
+      box-shadow: 0 10px 24px rgba(217,79,121,.25);
+    }
+
+    .moment h3 { margin: 0 0 4px; font-size: 19px; }
+    .moment p { margin: 0; color: var(--muted); line-height: 1.6; }
+
+    .promise-box {
+      text-align: center;
+      border-radius: 36px;
+      padding: clamp(35px, 7vw, 78px) 25px;
+      background:
+        linear-gradient(rgba(79,29,48,.72), rgba(79,29,48,.72)),
+        radial-gradient(circle at top, #ff91ae, #7b2e4c 75%);
+      color: white;
+      box-shadow: 0 28px 70px rgba(74,29,48,.25);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .promise-box::before,
+    .promise-box::after {
+      content: "✦";
+      position: absolute;
+      color: rgba(255,255,255,.18);
+      font-size: 130px;
+    }
+    .promise-box::before { left: -20px; top: -35px; }
+    .promise-box::after { right: -10px; bottom: -45px; }
+
+    .promise-box h2 {
+      font-family: "Playfair Display", serif;
+      font-size: clamp(42px, 7vw, 72px);
+      margin: 0 0 18px;
+    }
+
+    .promise-box p {
+      max-width: 680px;
+      margin: 0 auto;
+      line-height: 1.8;
+      color: rgba(255,255,255,.86);
+      font-size: 18px;
+    }
+
+    .surprise {
+      margin-top: 24px;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: white;
+      color: var(--rose-dark);
+      border: none;
+      border-radius: 999px;
+      padding: 14px 20px;
+      font-weight: 800;
+      cursor: pointer;
+      transition: .25s ease;
+    }
+    .surprise:hover { transform: translateY(-3px) scale(1.03); }
+
+    .secret {
+      max-height: 0;
+      opacity: 0;
+      overflow: hidden;
+      transition: max-height .8s ease, opacity .5s ease, margin .5s ease;
+      margin: 0 auto;
+      max-width: 700px;
+    }
+
+    .secret.show {
+      max-height: 350px;
+      opacity: 1;
+      margin-top: 26px;
+    }
+
+    .secret div {
+      padding: 22px;
+      border-radius: 22px;
+      background: rgba(255,255,255,.12);
+      border: 1px solid rgba(255,255,255,.2);
+      line-height: 1.8;
+    }
+
+    footer {
+      padding: 55px 20px 70px;
+      text-align: center;
+      color: var(--muted);
+    }
+    footer strong { color: var(--rose-dark); }
+
+    .heart-burst {
+      position: fixed;
+      pointer-events: none;
+      z-index: 999;
+      font-size: 18px;
+      animation: pop 1.2s ease forwards;
+    }
+
+    @keyframes pop {
+      0% { transform: translate(-50%,-50%) scale(.2); opacity: 0; }
+      20% { opacity: 1; }
+      100% { transform: translate(var(--x), var(--y)) scale(1.3) rotate(20deg); opacity: 0; }
+    }
+
+    @media (max-width: 820px) {
+      .grid { grid-template-columns: 1fr; }
+      .nav a { display: none; }
+      h1 { letter-spacing: -2px; }
+    }
+
+    @media (max-width: 520px) {
+      .moment { grid-template-columns: 56px 1fr; padding: 16px; }
+      .moment .number { width: 50px; height: 50px; border-radius: 16px; }
+      .hero { min-height: 92vh; }
+    }
+  </style>
+</head>
+<body>
+  <div id="petals"></div>
+
+  <div class="page">
+    <nav class="nav">
+      <div class="brand">For Sleepyhead ♡</div>
+      <a href="#letter">Open my little love note ↓</a>
+    </nav>
+
+    <header class="hero">
+      <div class="hero-inner">
+        <div class="eyebrow">A tiny corner of the internet, just for you</div>
+        <h1>Happy Girlfriend Day,<span>Sleepyhead.</span></h1>
+        <p class="hero-copy">
+          Distance may keep us in different cities today, but it could never make you feel any less close to my heart.
+          This page is a small reminder of how deeply loved, missed, and cherished you are.
+        </p>
+        <div class="cta-row">
+          <a class="button primary" href="#letter">Read my letter</a>
+          <button class="button secondary" onclick="burstHearts(event)">Tap for love ♡</button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="section" id="letter">
+        <div class="section-header">
+          <p>From my heart</p>
+          <h2>A love letter for my favourite person</h2>
+        </div>
+        <div class="love-letter glass reveal">
+          <p>
+            Dear Sleepyhead,<br><br>
+            Happy Girlfriend Day to the person who makes my ordinary days feel warmer, softer, and infinitely special.
+            I love the way you make me smile without even trying, the comfort I find in your voice, and the kutty happiness of simply knowing that you are mine.
+            Even when we are sooo far apart, you will always remain the first person I want to tell everything to and the one I wish I could be beside at the beginning and end of every day.
+            Thank you for being my safe place, my favourite hottt distraction, my biggest source of comfort, and the sweetest part of my life.
+            I hope this little surprise makes you smile the way you make me smile every single day.
+            <br><br>
+            I love you, I miss you, and I cannot wait for all the memories still waiting for us.
+          </p>
+          <div class="sign">Always yours,</div>
+          <div class="sign"><strong>Archith</strong></div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-header">
+          <p>Why you</p>
+          <h2>Some of the many things I love about you</h2>
+        </div>
+        <div class="grid">
+          <article class="card glass reveal">
+            <div class="icon">☀️</div>
+            <h3>Your warmth</h3>
+            <p>You have this beautiful way of making everything feel lighter, safer, and a little more hopeful.</p>
+          </article>
+          <article class="card glass reveal">
+            <div class="icon">🥹</div>
+            <h3>Your softness</h3>
+            <p>The little things you do, the way you care, and your gentle heart make you impossible not to love.</p>
+          </article>
+          <article class="card glass reveal">
+            <div class="icon">🥵</div>
+            <h3>You're hottt</h3>
+            <p>Lmao even if madam is homeless 95% of the time, the remaining 5% is just madam being the prettiest and hottest.</p>
+          </article>
+          <article class="card glass reveal">
+            <div class="icon">😂</div>
+            <h3>Your laugh</h3>
+            <p>It is easily one of my favourite sounds, especially when I am the reason behind it.</p>
+          </article>
+          <article class="card glass reveal">
+            <div class="icon">🌙</div>
+            <h3>Your sleepy side</h3>
+            <p>Whether you are half-awake, grumpy, cute, or all three at once, you are still my favourite Sleepyhead.</p>
+          </article>
+          <article class="card glass reveal">
+            <div class="icon">🏡</div>
+            <h3>The feeling of you</h3>
+            <p>No matter how far away you are, loving you somehow always feels like home.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-header">
+          <p>Us, always</p>
+          <h2>Things I am looking forward to</h2>
+        </div>
+        <div class="timeline">
+          <div class="moment glass reveal">
+            <div class="number">01</div>
+            <div><h3>The next time I see you</h3><p>That first hug after being apart — the kind that lasts a few seconds longer because neither of us wants to let go.</p></div>
+          </div>
+          <div class="moment glass reveal">
+            <div class="number">02</div>
+            <div><h3>A few ordinary days together😭</h3><p>Lazy mornings, food dates, random walks, shared silence, and all the simple moments like Mumbai.</p></div>
+          </div>
+          <div class="moment glass reveal">
+            <div class="number">03</div>
+            <div><h3>More ridiculous memories</h3><p>Inside jokes, bad pictures, spontaneous plans, and maybe just some long convos like madam wants.</p></div>
+          </div>
+          <div class="moment glass reveal">
+            <div class="number">04</div>
+            <div><h3>Every version of us</h3><p>The exciting days, the difficult days, the peaceful days — and choosing each other through all of them.</p></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="promise-box reveal">
+          <h2>One little promise</h2>
+          <p>
+            No matter how many cities, busy days, late replies, or sleepy calls come between us,
+            I will keep choosing you, caring for you, cheering for you, and reminding you how loved you are.
+          </p>
+          <button class="surprise" onclick="showSecret(event)">Open your final surprise 💌</button>
+          <div class="secret" id="secret">
+            <div>
+              Sleepyhead, you are not just my girlfriend — you are my favourite person, my softest thought, and one of the best things that has ever happened to me.
+              Happy Girlfriend Day, beautiful. I love you more than this little webpage could ever fit. ❤️
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      Made with too much love, a little code, and a lot of missing you.<br>
+      <strong>Happy Girlfriend Day, Sleepyhead ♡</strong>
+    </footer>
+  </div>
+
+  <script>
+    // Falling petals
+    const petalWrap = document.getElementById('petals');
+    for (let i = 0; i < 24; i++) {
+      const p = document.createElement('span');
+      p.className = 'petal';
+      p.style.left = Math.random() * 100 + 'vw';
+      p.style.animationDuration = (8 + Math.random() * 9) + 's';
+      p.style.animationDelay = (-Math.random() * 15) + 's';
+      p.style.setProperty('--drift', (Math.random() * 180 - 90) + 'px');
+      p.style.transform = `scale(${0.65 + Math.random() * 0.75})`;
+      petalWrap.appendChild(p);
+    }
+
+    // Scroll reveal
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.style.opacity = '1';
+          entry.target.style.transform = 'translateY(0)';
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+
+    document.querySelectorAll('.reveal').forEach((el) => {
+      el.style.opacity = '0';
+      el.style.transform = 'translateY(28px)';
+      el.style.transition = 'opacity .85s ease, transform .85s ease';
+      observer.observe(el);
+    });
+
+    function burstHearts(e) {
+      const hearts = ['❤','♡','💕','💗','✨'];
+      const x = e.clientX || window.innerWidth / 2;
+      const y = e.clientY || window.innerHeight / 2;
+      for (let i = 0; i < 18; i++) {
+        const h = document.createElement('span');
+        h.className = 'heart-burst';
+        h.textContent = hearts[Math.floor(Math.random()*hearts.length)];
+        h.style.left = x + 'px';
+        h.style.top = y + 'px';
+        h.style.setProperty('--x', (Math.random()*260 - 130) + 'px');
+        h.style.setProperty('--y', (Math.random()*-240 - 30) + 'px');
+        h.style.animationDelay = (Math.random()*.15) + 's';
+        document.body.appendChild(h);
+        setTimeout(() => h.remove(), 1400);
+      }
+    }
+
+    function showSecret(e) {
+      document.getElementById('secret').classList.toggle('show');
+      burstHearts(e);
+    }
+
+    // Create a heart when the page is tapped/clicked lightly
+    document.addEventListener('click', (e) => {
+      if (e.target.closest('button')) return;
+      if (Math.random() > .65) {
+        const h = document.createElement('span');
+        h.className = 'heart-burst';
+        h.textContent = '♡';
+        h.style.left = e.clientX + 'px';
+        h.style.top = e.clientY + 'px';
+        h.style.setProperty('--x', (Math.random()*70 - 35) + 'px');
+        h.style.setProperty('--y', '-110px');
+        document.body.appendChild(h);
+        setTimeout(() => h.remove(), 1400);
+      }
+    });
+  </script>
+</body>
+</html>
